@@ -1,1 +1,1 @@
-![moamoa_ERD](https://user-images.githubusercontent.com/23096178/87869912-9badc200-c9de-11ea-8147-6219da172570.JPG)
+![moamoa_ERD](https://user-images.githubusercontent.com/23096178/87872225-b178b280-c9f1-11ea-954f-4a1f6b4305ce.JPG)
